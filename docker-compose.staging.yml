@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  restaurant-menu:
+    environment:
+      - NODE_ENV=staging
+    ports:
+      - "3001:3000"  # Different port for staging
+    
+  nginx:
+    ports:
+      - "8080:80"    # Different port for staging
+    volumes:
+      - ./nginx.staging.conf:/etc/nginx/nginx.conf:ro

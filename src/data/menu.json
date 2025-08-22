@@ -1,0 +1,254 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": {
+        "tr": "Ana Yemekler",
+        "en": "Main Dishes",
+        "de": "Hauptgerichte",
+        "fr": "Plats Principaux",
+        "ar": "الأطباق الرئيسية",
+        "ru": "Основные Блюда"
+      },
+      "description": {
+        "tr": "Doyurucu ve lezzetli ana yemeklerimiz",
+        "en": "Satisfying and delicious main dishes",
+        "de": "Sättigende und köstliche Hauptgerichte",
+        "fr": "Plats principaux copieux et délicieux",
+        "ar": "أطباق رئيسية مشبعة ولذيذة",
+        "ru": "Сытные и вкусные основные блюда"
+      },
+      "color": "bg-red-500",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": {
+        "tr": "Başlangıçlar",
+        "en": "Appetizers",
+        "de": "Vorspeisen",
+        "fr": "Entrées",
+        "ar": "المقبلات",
+        "ru": "Закуски"
+      },
+      "description": {
+        "tr": "Meze ve başlangıç lezzetleri",
+        "en": "Appetizers and starter delights",
+        "de": "Vorspeisen und Starter-Köstlichkeiten",
+        "fr": "Mezze et délices d'entrée",
+        "ar": "مقبلات ونكهات البداية",
+        "ru": "Мезе и закуски"
+      },
+      "color": "bg-green-500",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": {
+        "tr": "Tatlılar",
+        "en": "Desserts",
+        "de": "Desserts",
+        "fr": "Desserts",
+        "ar": "الحلويات",
+        "ru": "Десерты"
+      },
+      "description": {
+        "tr": "Ev yapımı tatlılarımız",
+        "en": "Our homemade desserts",
+        "de": "Unsere hausgemachten Desserts",
+        "fr": "Nos desserts faits maison",
+        "ar": "حلوياتنا المنزلية",
+        "ru": "Наши домашние десерты"
+      },
+      "color": "bg-purple-500",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    },
+    {
+      "id": "4",
+      "name": {
+        "tr": "İçecekler",
+        "en": "Beverages",
+        "de": "Getränke",
+        "fr": "Boissons",
+        "ar": "المشروبات",
+        "ru": "Напитки"
+      },
+      "description": {
+        "tr": "Sıcak ve soğuk içecekler",
+        "en": "Hot and cold beverages",
+        "de": "Heiße und kalte Getränke",
+        "fr": "Boissons chaudes et froides",
+        "ar": "مشروبات ساخنة وباردة",
+        "ru": "Горячие и холодные напитки"
+      },
+      "color": "bg-blue-500",
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-01-15T10:00:00Z"
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "1",
+      "name": {
+        "tr": "Köfte",
+        "en": "Meatballs",
+        "de": "Fleischbällchen",
+        "fr": "Boulettes de Viande",
+        "ar": "كرات اللحم",
+        "ru": "Котлеты"
+      },
+      "description": {
+        "tr": "Ev yapımı köfte, pilav ve salata ile",
+        "en": "Homemade meatballs with rice and salad",
+        "de": "Hausgemachte Fleischbällchen mit Reis und Salat",
+        "fr": "Boulettes de viande maison avec riz et salade",
+        "ar": "كرات لحم منزلية مع الأرز والسلطة",
+        "ru": "Домашние котлеты с рисом и салатом"
+      },
+      "ingredients": {
+        "tr": ["Dana eti", "Bulgur", "Soğan", "Baharat", "Pilav", "Salata"],
+        "en": ["Beef", "Bulgur", "Onion", "Spices", "Rice", "Salad"],
+        "de": ["Rindfleisch", "Bulgur", "Zwiebel", "Gewürze", "Reis", "Salat"],
+        "fr": ["Bœuf", "Boulgour", "Oignon", "Épices", "Riz", "Salade"],
+        "ar": ["لحم البقر", "البرغل", "البصل", "التوابل", "الأرز", "السلطة"],
+        "ru": ["Говядина", "Булгур", "Лук", "Специи", "Рис", "Салат"]
+      },
+      "price": 85,
+      "image": "https://images.pexels.com/photos/8753657/pexels-photo-8753657.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "categoryId": "1",
+      "createdAt": "2024-01-15T10:30:00Z",
+      "updatedAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "name": {
+        "tr": "Izgara Tavuk",
+        "en": "Grilled Chicken",
+        "de": "Gegrilltes Hähnchen",
+        "fr": "Poulet Grillé",
+        "ar": "دجاج مشوي",
+        "ru": "Курица Гриль"
+      },
+      "description": {
+        "tr": "Marine edilmiş tavuk göğsü, garnitür ile",
+        "en": "Marinated chicken breast with garnish",
+        "de": "Marinierte Hähnchenbrust mit Beilage",
+        "fr": "Poitrine de poulet marinée avec garniture",
+        "ar": "صدر دجاج متبل مع الزينة",
+        "ru": "Маринованная куриная грудка с гарниром"
+      },
+      "ingredients": {
+        "tr": ["Tavuk göğsü", "Baharatlar", "Patates", "Sebze"],
+        "en": ["Chicken breast", "Spices", "Potatoes", "Vegetables"],
+        "de": ["Hähnchenbrust", "Gewürze", "Kartoffeln", "Gemüse"],
+        "fr": ["Poitrine de poulet", "Épices", "Pommes de terre", "Légumes"],
+        "ar": ["صدر الدجاج", "التوابل", "البطاطس", "الخضار"],
+        "ru": ["Куриная грудка", "Специи", "Картофель", "Овощи"]
+      },
+      "price": 75,
+      "image": "https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "categoryId": "1",
+      "createdAt": "2024-01-15T11:00:00Z",
+      "updatedAt": "2024-01-15T11:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": {
+        "tr": "Humus",
+        "en": "Hummus",
+        "de": "Hummus",
+        "fr": "Houmous",
+        "ar": "حمص",
+        "ru": "Хумус"
+      },
+      "description": {
+        "tr": "Geleneksel humus, zeytinyağı ve nohut ile",
+        "en": "Traditional hummus with olive oil and chickpeas",
+        "de": "Traditioneller Hummus mit Olivenöl und Kichererbsen",
+        "fr": "Houmous traditionnel à l'huile d'olive et pois chiches",
+        "ar": "حمص تقليدي بزيت الزيتون والحمص",
+        "ru": "Традиционный хумус с оливковым маслом и нутом"
+      },
+      "ingredients": {
+        "tr": ["Nohut", "Tahin", "Zeytinyağı", "Sarımsak", "Limon"],
+        "en": ["Chickpeas", "Tahini", "Olive oil", "Garlic", "Lemon"],
+        "de": ["Kichererbsen", "Tahini", "Olivenöl", "Knoblauch", "Zitrone"],
+        "fr": ["Pois chiches", "Tahini", "Huile d'olive", "Ail", "Citron"],
+        "ar": ["الحمص", "الطحينة", "زيت الزيتون", "الثوم", "الليمون"],
+        "ru": ["Нут", "Тахини", "Оливковое масло", "Чеснок", "Лимон"]
+      },
+      "price": 25,
+      "image": "https://images.pexels.com/photos/6107787/pexels-photo-6107787.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "categoryId": "2",
+      "createdAt": "2024-01-15T11:30:00Z",
+      "updatedAt": "2024-01-15T11:30:00Z"
+    },
+    {
+      "id": "4",
+      "name": {
+        "tr": "Baklava",
+        "en": "Baklava",
+        "de": "Baklava",
+        "fr": "Baklava",
+        "ar": "بقلاوة",
+        "ru": "Пахлава"
+      },
+      "description": {
+        "tr": "Antep fıstıklı ev yapımı baklava",
+        "en": "Homemade baklava with pistachios",
+        "de": "Hausgemachte Baklava mit Pistazien",
+        "fr": "Baklava maison aux pistaches",
+        "ar": "بقلاوة منزلية بالفستق",
+        "ru": "Домашняя пахлава с фисташками"
+      },
+      "ingredients": {
+        "tr": ["Yufka", "Fıstık", "Şerbet", "Tereyağı"],
+        "en": ["Phyllo dough", "Pistachios", "Syrup", "Butter"],
+        "de": ["Filoteig", "Pistazien", "Sirup", "Butter"],
+        "fr": ["Pâte filo", "Pistaches", "Sirop", "Beurre"],
+        "ar": ["عجينة الفيلو", "الفستق", "الشراب", "الزبدة"],
+        "ru": ["Тесто фило", "Фисташки", "Сироп", "Масло"]
+      },
+      "price": 45,
+      "image": "https://images.pexels.com/photos/7474129/pexels-photo-7474129.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "categoryId": "3",
+      "createdAt": "2024-01-15T12:00:00Z",
+      "updatedAt": "2024-01-15T12:00:00Z"
+    },
+    {
+      "id": "5",
+      "name": {
+        "tr": "Türk Kahvesi",
+        "en": "Turkish Coffee",
+        "de": "Türkischer Kaffee",
+        "fr": "Café Turc",
+        "ar": "قهوة تركية",
+        "ru": "Турецкий Кофе"
+      },
+      "description": {
+        "tr": "Geleneksel Türk kahvesi, lokum ile",
+        "en": "Traditional Turkish coffee with Turkish delight",
+        "de": "Traditioneller türkischer Kaffee mit Lokum",
+        "fr": "Café turc traditionnel avec loukoum",
+        "ar": "قهوة تركية تقليدية مع الحلقوم",
+        "ru": "Традиционный турецкий кофе с рахат-лукумом"
+      },
+      "ingredients": {
+        "tr": ["Kahve", "Şeker", "Su"],
+        "en": ["Coffee", "Sugar", "Water"],
+        "de": ["Kaffee", "Zucker", "Wasser"],
+        "fr": ["Café", "Sucre", "Eau"],
+        "ar": ["القهوة", "السكر", "الماء"],
+        "ru": ["Кофе", "Сахар", "Вода"]
+      },
+      "price": 15,
+      "image": "https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg?auto=compress&cs=tinysrgb&w=500",
+      "categoryId": "4",
+      "createdAt": "2024-01-15T12:30:00Z",
+      "updatedAt": "2024-01-15T12:30:00Z"
+    }
+  ]
+}
